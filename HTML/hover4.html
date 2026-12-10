@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1::before{
+        content:"😒"
+    }
+    h1::after{
+        content:"👌"
+    }
+    h2::first-letter{
+        color: aquamarine;
+    }
+    h2::first-line{
+        color: blue;
+    }
+    h2::selection{
+        color: aliceblue;
+        background-color: rgb(255, 0, 0);
+    }
+    input::placeholder{
+        background-color: blueviolet;
+        color: black;
+    }
+    .box{
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        transition: all 0.5s ease-in-out;
+    }
+    .box:hover{
+        background-color: brown;
+    }
+    .mev{
+        width: 100px;
+        height: 100px;
+        background-color: burlywood;
+        animation: box1 1s ease-in-out infinite;
+    }
+    @keyframes box1{
+        0%{
+            background-color: aquamarine;
+        }25%{
+            background-color: blue;
+        }50%{
+            background-color: chartreuse;
+        }75%{
+            background-color: cornflowerblue;
+        }100%{
+            background-color: aliceblue;
+        }
+    }
+</style>
+<body>
+    <h1>kmev kmev</h1>
+    <h2>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Commodi debitis reprehenderit deserunt atque impedit, magnam odit earum doloremque aliquam rerum facere id fugiat qui odio maiores. Autem placeat dolorum enim.</h2>
+    <input type="text" placeholder="Enter username">
+    <div class="box"></div>
+    <button>click me</button>
+    <div class="mev"></div>
+</body>
+</html>
